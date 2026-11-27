@@ -355,7 +355,7 @@ If your Dongle-M is already on the correct Thread network, avoid **Form Network*
 
 ## Settings, Radio status and backup/restore (unreleased)
 
-> Available in the fork pre-release [v2.3.0-br.1](https://github.com/mRgAmEwAtCh/esp-thread-br-sonoff-donglem/releases/tag/v2.3.0-br.1) (HARDWARE PASS on two units, 2026-11-27). Not part of an upstream Scoobler release.
+> Available since the fork pre-release v2.3.0-br.1; latest: [v2.3.0-br.2](https://github.com/mRgAmEwAtCh/esp-thread-br-sonoff-donglem/releases/tag/v2.3.0-br.2) (HARDWARE PASS, 2026-11-27). Not part of an upstream Scoobler release.
 
 This firmware adds three things to the Web UI and a REST API below `/br/`:
 
