@@ -7,6 +7,13 @@ and this project uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Fixed (fork)
+
+- Radio page: show the device's own router-table entry as "this device" with
+  its extended address instead of `0000000000000000` and link quality 0, and
+  show RSSI values OpenThread has not measured yet as "-" instead of `127`.
+  Hardware-tested on BR1 on 2026-11-27.
+
 ### Documentation
 
 - Rework the README for the published v2.3.0 release: make the installation
