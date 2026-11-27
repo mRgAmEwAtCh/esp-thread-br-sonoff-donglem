@@ -6,7 +6,8 @@ to the border router web server. It registers its routes through
 `esp_br_web_register_extension()`, ahead of the static-file catch-all, and serves two
 embedded pages: `/settings.html` and `/radio.html`.
 
-Status: built and host-tested only. Not yet validated on Dongle-M hardware.
+Status: released in the fork pre-release v2.3.0-br.1 (HARDWARE PASS on two Dongle-M units,
+2026-11-27). See [releases/v2.3.0-br.1.md](releases/v2.3.0-br.1.md) for the tested scope.
 
 Like the rest of the Web UI, these endpoints have no authentication. Backups contain
 the Thread network key.

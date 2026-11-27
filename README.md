@@ -355,9 +355,9 @@ If your Dongle-M is already on the correct Thread network, avoid **Form Network*
 
 ## Settings, Radio status and backup/restore (unreleased)
 
-> Not yet hardware-validated and not part of any published release.
+> Available in the fork pre-release [v2.3.0-br.1](https://github.com/mRgAmEwAtCh/esp-thread-br-sonoff-donglem/releases/tag/v2.3.0-br.1) (HARDWARE PASS on two units, 2026-11-27). Not part of an upstream Scoobler release.
 
-Builds from the current source add three things to the Web UI and a REST API below `/br/`:
+This firmware adds three things to the Web UI and a REST API below `/br/`:
 
 - **Management → Settings:** persistent overrides, stored in NVS, for radio transmit power and CCA threshold, MAC frame retries, TREL, Thread router/leader tuning, border routing (RIO and route preference, DHCPv6-PD, NAT64), the Backbone Router and log levels. Changes are applied immediately unless marked as needing a restart. Settings survive reboots and settings-preserving upgrades; a fresh installation resets them.
 - **Radio:** link quality per neighbor (RSSI, link quality, frame and message error rates), router and child tables, MAC and MLE counters, CCA failure rate, TREL peers and border-routing prefixes.
